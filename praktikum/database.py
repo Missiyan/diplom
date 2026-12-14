@@ -15,8 +15,8 @@ class Database:
         self.ingredients: List[Ingredient] = []
 
         self.buns.append(Bun("black bun", 100))
-        self.buns.append(Bun("white bun", 200))
-        self.buns.append(Bun("red bun", 300))
+        self.buns.append(Bun("red bun", 200))
+        self.buns.append(Bun("white bun", 300))
 
         self.ingredients.append(Ingredient(INGREDIENT_TYPE_SAUCE, "hot sauce", 100))
         self.ingredients.append(Ingredient(INGREDIENT_TYPE_SAUCE, "sour cream", 200))
